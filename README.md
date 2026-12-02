@@ -1,7 +1,5 @@
 # Kubernetes appOps Security Talks
 
-[![Build Status](https://oss.cloudogu.com/jenkins/buildStatus/icon?job=cloudogu-github%2Fk8s-security-3-things%2Fmaster)](https://oss.cloudogu.com/jenkins/job/cloudogu-github/job/k8s-security-3-things/job/master/)
-
 Resources for some talks on the topic Kubernetes appOps Security by [schnatterer](http://github.com/schnatterer/).
 
 See
